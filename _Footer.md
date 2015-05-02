@@ -1,1 +1,1 @@
-&copy; Luckdrum
+For developers
